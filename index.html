@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Çeviri Portfolyo</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/turn.js/4/turn.min.js"></script>
+  <style>
+    body {
+      background: linear-gradient(to right, #f8fafc, #e2e8f0);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    #flipbook {
+      width: 600px;
+      height: 400px;
+      margin: auto;
+    }
+    #flipbook .page {
+      background: white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      padding: 20px;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body class="p-6">
+  <header class="text-center mb-8">
+    <h1 class="text-4xl font-bold text-gray-800 mb-2 animate-bounce">Selen'in Çeviri Portfolyosu</h1>
+    <p class="text-lg text-gray-600">Çevirdiğim kitapları keşfedin</p>
+  </header>
+
+  <main class="flex flex-col items-center gap-10">
+    <!-- Flipbook Bölümü -->
+    <div id="flipbook" class="shadow-2xl rounded-2xl overflow-hidden">
+      <div class="page">📖 Kitap 1 - İlk Sayfa<br><br>Kitap hakkında kısa tanıtım.</div>
+      <div class="page">Alıntılar, örnek metin veya görseller.</div>
+      <div class="page">📖 Kitap 2 - İlk Sayfa<br><br>Kitap hakkında kısa tanıtım.</div>
+      <div class="page">Alıntılar, örnek metin veya görseller.</div>
+    </div>
+
+    <!-- Kitap Kartları -->
+    <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 w-full max-w-5xl">
+      <div class="bg-white p-6 rounded-2xl shadow hover:scale-105 transform transition">
+        <h2 class="text-xl font-bold mb-2">Kitap 1</h2>
+        <p class="text-gray-600 mb-4">Türkçeye kazandırılan eser hakkında bilgi.</p>
+        <button class="bg-blue-500 text-white px-4 py-2 rounded-xl">İncele</button>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow hover:scale-105 transform transition">
+        <h2 class="text-xl font-bold mb-2">Kitap 2</h2>
+        <p class="text-gray-600 mb-4">Kitabın kısa açıklaması.</p>
+        <button class="bg-blue-500 text-white px-4 py-2 rounded-xl">İncele</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center mt-10 text-gray-500">
+    © 2025 Selen Çeviri Portfolyo
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      $("#flipbook").turn({
+        autoCenter: true
+      });
+    });
+  </script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</body>
+</html>
